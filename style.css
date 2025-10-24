@@ -1,0 +1,84 @@
+    body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            background-color: #99F;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+  
+	       .header {
+            width: 975px;
+            background: #99F;
+            padding-left: 45px;
+            padding-top: 10px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #C0C0C0;
+            line-height: 70px;
+            text-align: left;
+            margin-top: 20px;
+			background-image:url(gambar1.jpg)
+        }
+		
+		   .list {
+            width: 1020px;
+            height: 10px;
+            background: #C0C0C0;
+            margin-top: -5px;
+            font-size:14px;
+            color:#FFF;
+        }
+
+        .menu {
+            width: 1020px;
+            background-color: #00509E;
+            padding: 15px 0;
+            margin-top: 5px;
+        }
+
+        .menu a {
+            margin: 0 35px;
+            text-decoration: none;
+            color: #FFFFFF;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            color: #FFD447;
+        }
+
+        .content {
+            width: 900px;
+            background: #C0C0C0 ;
+            padding: 20px;
+            margin-top: 10px;
+            text-align: left;
+            font-size: 12px;
+            min-height: 400px; 
+            color: #000000; 
+        }
+
+        .content-box {
+            background-color: #E9F3FF;
+            border: 1px solid #B3D7FF;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .footer {
+            width: 975px;
+            background: #00509E; 
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+		
+		a{
+			text-decoration:none;
+		 }
+
+
